@@ -32,45 +32,45 @@ Total: **97,295** lines of code across **339** files in the top 5 languages.
 
 ## Release
 
-- **Latest**: `v0.5.0` (2026-11-14)
-- **Last commit**: 2026-11-14
+- **Latest**: `v0.5.1` (2026-12-17)
+- **Last commit**: 2026-12-17
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 33,530 · **Forks**: 3,731 · **Open issues**: 400 · **Contributors**: 21
+- **Stars**: 33,551 · **Forks**: 3,725 · **Open issues**: 401 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 13 · **Merged PRs**: 151 · **Open PRs**: 201 · **Closed issues**: 154 · **Open issues**: 246 · **Commits**: 748
+- **Releases**: 14 · **Merged PRs**: 152 · **Open PRs**: 201 · **Closed issues**: 156 · **Open issues**: 245 · **Commits**: 750
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-16 | 0 | 0 | 27 | 1 | 22 | 0 |
-| last60d | 2026-10-17 | 1 | 10 | 51 | 2 | 45 | 56 |
-| 90d | 2026-09-17 | 1 | 12 | 76 | 7 | 57 | 59 |
-| last180d | 2026-06-19 | 2 | 33 | 154 | 38 | 126 | 151 |
-| 360d | 2025-12-21 | 6 | 78 | 195 | 66 | 191 | 268 |
-| last720d | 2024-12-26 | 13 | 151 | 201 | 154 | 246 | 748 |
+| 30d | 2026-11-18 | 1 | 1 | 28 | 3 | 20 | 2 |
+| last60d | 2026-10-19 | 2 | 11 | 49 | 4 | 44 | 58 |
+| 90d | 2026-09-19 | 2 | 13 | 77 | 9 | 55 | 61 |
+| last180d | 2026-06-21 | 3 | 34 | 154 | 40 | 125 | 153 |
+| 360d | 2025-12-23 | 7 | 76 | 195 | 65 | 190 | 270 |
+| last720d | 2024-12-28 | 14 | 152 | 201 | 156 | 245 | 745 |
 
 ## Release assets
 
 | Asset | Size | Target |
 |-------|-----:|--------|
-| [latest.json](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/latest.json) | 4.9 KiB | `other` |
-| [meetily_0.5.0_aarch64.dmg](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_aarch64.dmg) | 45.8 MiB | `other` |
-| [meetily_0.5.0_amd64.AppImage](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.AppImage) | 138.6 MiB | `other` |
-| [meetily_0.5.0_amd64.AppImage.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.AppImage.sig) | 420 B | `other` |
-| [meetily_0.5.0_amd64.deb](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.deb) | 70.4 MiB | `runtime/deb/amd64` |
-| [meetily_0.5.0_amd64.deb.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_amd64.deb.sig) | 412 B | `other` |
-| [meetily_0.5.0_x64-setup.exe](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_x64-setup.exe) | 40.6 MiB | `other` |
-| [meetily_0.5.0_x64-setup.exe.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_x64-setup.exe.sig) | 416 B | `other` |
-| [meetily_0.5.0_x64_en-US.msi](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_x64_en-US.msi) | 65.6 MiB | `other` |
-| [meetily_0.5.0_x64_en-US.msi.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_0.5.0_x64_en-US.msi.sig) | 416 B | `other` |
-| [meetily_aarch64.app.tar.gz](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_aarch64.app.tar.gz) | 47.1 MiB | `native/linux/arm64` |
-| [meetily_aarch64.app.tar.gz.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.0/meetily_aarch64.app.tar.gz.sig) | 404 B | `other` |
+| [latest.json](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/latest.json) | 4.2 KiB | `other` |
+| [meetily_0.5.1_aarch64.dmg](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_aarch64.dmg) | 45.8 MiB | `other` |
+| [meetily_0.5.1_amd64.AppImage](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.AppImage) | 138.6 MiB | `other` |
+| [meetily_0.5.1_amd64.AppImage.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.AppImage.sig) | 420 B | `other` |
+| [meetily_0.5.1_amd64.deb](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.deb) | 70.4 MiB | `runtime/deb/amd64` |
+| [meetily_0.5.1_amd64.deb.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.deb.sig) | 412 B | `other` |
+| [meetily_0.5.1_x64-setup.exe](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64-setup.exe) | 40.6 MiB | `other` |
+| [meetily_0.5.1_x64-setup.exe.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64-setup.exe.sig) | 416 B | `other` |
+| [meetily_0.5.1_x64_en-US.msi](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64_en-US.msi) | 65.6 MiB | `other` |
+| [meetily_0.5.1_x64_en-US.msi.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64_en-US.msi.sig) | 416 B | `other` |
+| [meetily_aarch64.app.tar.gz](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_aarch64.app.tar.gz) | 47.1 MiB | `native/linux/arm64` |
+| [meetily_aarch64.app.tar.gz.sig](https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_aarch64.app.tar.gz.sig) | 404 B | `other` |
 
 ## Improve this data
 
@@ -81,4 +81,4 @@ Install metadata for meetily lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261216.yml` · 2026-12-16T16:05:50Z._
+_Snapshot: `data/card/261218.yml` · 2026-12-18T06:11:06Z._
