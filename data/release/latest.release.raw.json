@@ -67,7 +67,7 @@
       "state": "uploaded",
       "size": 4294,
       "digest": "sha256:ae935a21a1a6cad3a1169514b470042639f42beac223372bb877d9016426cb18",
-      "download_count": 6183,
+      "download_count": 7388,
       "created_at": "2026-12-17T15:08:14Z",
       "updated_at": "2026-12-17T15:08:23Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/latest.json"
@@ -103,7 +103,7 @@
       "state": "uploaded",
       "size": 48056304,
       "digest": "sha256:d5eb43969012cc8020f8b4850ddda80685b263ddbec90db9d73be4333d75b6e9",
-      "download_count": 1336,
+      "download_count": 1740,
       "created_at": "2026-12-17T13:46:31Z",
       "updated_at": "2026-12-17T13:46:33Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_aarch64.dmg"
@@ -139,7 +139,7 @@
       "state": "uploaded",
       "size": 145381880,
       "digest": "sha256:603f3b1cdf2bb6e108baa41f5aa123c431a247272f6e1caf9ee38e6d164e3c4d",
-      "download_count": 117,
+      "download_count": 152,
       "created_at": "2026-12-17T13:52:41Z",
       "updated_at": "2026-12-17T13:52:46Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.AppImage"
@@ -175,7 +175,7 @@
       "state": "uploaded",
       "size": 420,
       "digest": "sha256:637de323d07f3d98d5194c16666ce7a0741751375db47694def2852a64887184",
-      "download_count": 17,
+      "download_count": 21,
       "created_at": "2026-12-17T13:52:47Z",
       "updated_at": "2026-12-17T13:52:47Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.AppImage.sig"
@@ -211,7 +211,7 @@
       "state": "uploaded",
       "size": 73860588,
       "digest": "sha256:bdda86f3e2b70d7d6963d567131eebafcf7206c006a42e77bb044da21090451d",
-      "download_count": 111,
+      "download_count": 134,
       "created_at": "2026-12-17T13:52:35Z",
       "updated_at": "2026-12-17T13:52:38Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.deb"
@@ -247,7 +247,7 @@
       "state": "uploaded",
       "size": 412,
       "digest": "sha256:3344a05954168b08ef1f798d4956ce65a60de7f2ddb0fb878dac4bed389b3881",
-      "download_count": 14,
+      "download_count": 16,
       "created_at": "2026-12-17T13:52:39Z",
       "updated_at": "2026-12-17T13:52:39Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_amd64.deb.sig"
@@ -283,7 +283,7 @@
       "state": "uploaded",
       "size": 42577200,
       "digest": "sha256:ce3b89d95dae76b5848744cfa5c506a7d0738062f8f2628ae09732e13182b2ef",
-      "download_count": 1142,
+      "download_count": 1432,
       "created_at": "2026-12-17T14:45:26Z",
       "updated_at": "2026-12-17T14:45:28Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64-setup.exe"
@@ -319,7 +319,7 @@
       "state": "uploaded",
       "size": 416,
       "digest": "sha256:4fc0f8f1f1737615ec0701156549adc812ab60aedde09de2ea3b4f73984f18dc",
-      "download_count": 16,
+      "download_count": 19,
       "created_at": "2026-12-17T14:45:28Z",
       "updated_at": "2026-12-17T14:45:29Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64-setup.exe.sig"
@@ -355,7 +355,7 @@
       "state": "uploaded",
       "size": 68800512,
       "digest": "sha256:858644363b839b5c653d91fc5b85793e9a09e6a80241134cf779f2e936b1f8ea",
-      "download_count": 86,
+      "download_count": 100,
       "created_at": "2026-12-17T14:45:22Z",
       "updated_at": "2026-12-17T14:45:25Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64_en-US.msi"
@@ -391,7 +391,7 @@
       "state": "uploaded",
       "size": 416,
       "digest": "sha256:bfe359c69a958e1d4fd4af26b5315e97ce2c305ffcca3fece31488d7f405fa07",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T14:45:25Z",
       "updated_at": "2026-12-17T14:45:26Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_0.5.1_x64_en-US.msi.sig"
@@ -427,7 +427,7 @@
       "state": "uploaded",
       "size": 49354377,
       "digest": "sha256:138d7bdbe20844799f45f4b5b15049e8a6664c08893575d55dd7ac4e1fe18876",
-      "download_count": 314,
+      "download_count": 356,
       "created_at": "2026-12-17T13:46:34Z",
       "updated_at": "2026-12-17T13:46:37Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_aarch64.app.tar.gz"
@@ -463,7 +463,7 @@
       "state": "uploaded",
       "size": 404,
       "digest": "sha256:981c84459abb22934ea20efaaa1d0ba080bf50661b69085ffc5c62a045b755e4",
-      "download_count": 12,
+      "download_count": 13,
       "created_at": "2026-12-17T13:46:38Z",
       "updated_at": "2026-12-17T13:46:38Z",
       "browser_download_url": "https://github.com/Zackriya-Solutions/meetily/releases/download/v0.5.1/meetily_aarch64.app.tar.gz.sig"
