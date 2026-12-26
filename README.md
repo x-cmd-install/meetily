@@ -33,27 +33,27 @@ Total: **97,295** lines of code across **339** files in the top 5 languages.
 ## Release
 
 - **Latest**: `v0.5.1` (2026-12-17)
-- **Last commit**: 2026-12-17
+- **Last commit**: 2026-12-25
 - **Assets in release**: 12
 
 ## Popularity
 
-- **Stars**: 33,710 · **Forks**: 3,718 · **Open issues**: 409 · **Contributors**: 21
+- **Stars**: 33,730 · **Forks**: 3,723 · **Open issues**: 409 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 152 · **Open PRs**: 207 · **Closed issues**: 164 · **Open issues**: 245 · **Commits**: 750
+- **Releases**: 14 · **Merged PRs**: 152 · **Open PRs**: 207 · **Closed issues**: 164 · **Open issues**: 245 · **Commits**: 752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-25 | 1 | 1 | 20 | 3 | 22 | 2 |
-| last60d | 2026-10-26 | 2 | 10 | 50 | 4 | 48 | 47 |
-| 90d | 2026-09-26 | 2 | 13 | 82 | 9 | 62 | 59 |
-| last180d | 2026-06-28 | 3 | 34 | 158 | 43 | 126 | 153 |
-| 360d | 2025-12-30 | 7 | 72 | 201 | 70 | 193 | 250 |
-| last720d | 2025-01-04 | 14 | 151 | 207 | 164 | 245 | 727 |
+| 30d | 2026-11-26 | 1 | 1 | 20 | 3 | 22 | 4 |
+| last60d | 2026-10-27 | 2 | 10 | 50 | 3 | 47 | 49 |
+| 90d | 2026-09-27 | 2 | 13 | 82 | 9 | 62 | 61 |
+| last180d | 2026-06-29 | 3 | 34 | 158 | 43 | 126 | 155 |
+| 360d | 2025-12-31 | 7 | 70 | 201 | 70 | 193 | 252 |
+| last720d | 2025-01-05 | 14 | 151 | 207 | 164 | 245 | 729 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for meetily lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261225.yml` · 2026-12-25T06:56:00Z._
+_Snapshot: `data/card/261226.yml` · 2026-12-26T06:43:58Z._
