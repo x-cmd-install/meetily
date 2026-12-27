@@ -38,22 +38,22 @@ Total: **97,295** lines of code across **339** files in the top 5 languages.
 
 ## Popularity
 
-- **Stars**: 33,730 · **Forks**: 3,723 · **Open issues**: 409 · **Contributors**: 21
+- **Stars**: 33,763 · **Forks**: 3,727 · **Open issues**: 410 · **Contributors**: 21
 
 ## Totals (cumulative)
 
-- **Releases**: 14 · **Merged PRs**: 152 · **Open PRs**: 207 · **Closed issues**: 164 · **Open issues**: 245 · **Commits**: 752
+- **Releases**: 14 · **Merged PRs**: 152 · **Open PRs**: 207 · **Closed issues**: 164 · **Open issues**: 246 · **Commits**: 752
 
 ## Recent activity
 
 | Window | Since | Releases | Merged PRs | Open PRs | Closed issues | Open issues | Commits |
 |---|---|---:|---:|---:|---:|---:|---:|
-| 30d | 2026-11-26 | 1 | 1 | 20 | 3 | 22 | 4 |
-| last60d | 2026-10-27 | 2 | 10 | 50 | 3 | 47 | 49 |
-| 90d | 2026-09-27 | 2 | 13 | 82 | 9 | 62 | 61 |
-| last180d | 2026-06-29 | 3 | 34 | 158 | 43 | 126 | 155 |
-| 360d | 2025-12-31 | 7 | 70 | 201 | 70 | 193 | 252 |
-| last720d | 2025-01-05 | 14 | 151 | 207 | 164 | 245 | 729 |
+| 30d | 2026-11-27 | 1 | 1 | 20 | 3 | 23 | 4 |
+| last60d | 2026-10-28 | 2 | 9 | 46 | 3 | 43 | 49 |
+| 90d | 2026-09-28 | 2 | 13 | 81 | 9 | 62 | 61 |
+| last180d | 2026-06-30 | 3 | 34 | 157 | 43 | 127 | 155 |
+| 360d | 2026-01-01 | 6 | 70 | 201 | 70 | 194 | 252 |
+| last720d | 2025-01-06 | 14 | 151 | 207 | 164 | 246 | 729 |
 
 ## Release assets
 
@@ -81,4 +81,4 @@ Install metadata for meetily lives in the [x-cmd/install](https://github.com/x-c
 
 The data on this page (card / loc / scorecard / release) is auto-collected by [x-cmd-install-action](https://github.com/x-cmd-install/x-cmd-install-action) and is regenerated daily. Improvements to *install behaviour* (which version gets installed, platform-specific quirks, dependencies) belong upstream in the index.
 
-_Snapshot: `data/card/261226.yml` · 2026-12-26T06:43:58Z._
+_Snapshot: `data/card/261227.yml` · 2026-12-27T06:30:20Z._
